@@ -325,7 +325,7 @@ Q.timers = ['advisor_action', 'crisis_program',
             'agricultural_policy', 'domestic_enemies', 'fiscal_policy',
             'foreign_policy', 'judiciary', 'labor_affairs', 'military_policy',
             'police', 'align_cabinet', 'social_welfare',
-            'homosexual_rights', 'economic_policy', 'coalition_affairs',
+            'social_policy', 'economic_policy', 'coalition_affairs',
             'local_government', 'election_rigging', 'presidential_undermining',
             'government_overthrowing', 'labor_rights',
             'education_policy', 'curriculum',
@@ -342,25 +342,23 @@ Q.crisis_program_timer = 0;
 Q.fundraising_timer = 0;
 Q.ideology_timer = 0;
 Q.inter_party_relationships_timer = 0;
-Q.international_relations_timer = 0;
-Q.iron_front_timer = 0;
 Q.media_timer = 0;
+Q.paramilitary_funding_timer = 0;
 Q.enemies_timer = 0;
 Q.party_organizations_timer =  0;
 Q.rally_timer = 0;
-Q.reichsbanner_timer = 0;
+Q.party_harmony_timer = 0;
+Q.party_disunity_timer = 0;
 Q.shuffle_leadership_timer = 0;
-Q.streetfighting_timer = 0;
-Q.peoples_party_timer = 0;
 // n_elections is the number of elections that have happened since the start of the game.
 Q.n_elections = 0;
 // number of elections without a clear majority.
 Q.no_majority_elections = 0;
 // elections are not on a timer, but rather there is an indicator for whether you're in an electoral cycle.
-Q.in_election = 1;
-Q.next_election_year = 1928;
+Q.in_election = 0;
+Q.next_election_year = 1938;
 Q.next_election_month = 5;
-Q.next_election_time = 5;
+Q.next_election_time = 80;
 // government affairs timers
 Q.agricultural_policy_timer = 0;
 Q.domestic_enemies_timer = 0;
